@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-tool="discord">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discord Font Generator for Names &amp; Messages | Text2Fancy</title>
+<meta name="description" content="Preview Discord fonts for display names, or copy bold, italic, underline and strikethrough Markdown for chat messages. See your text before you paste.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://text2fancy.com/discord-font-generator">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Text2Fancy">
+<meta property="og:title" content="Discord Font Generator for Names &amp; Messages | Text2Fancy">
+<meta property="og:description" content="Preview Discord fonts for display names, or copy bold, italic, underline and strikethrough Markdown for chat messages. See your text before you paste.">
+<meta property="og:url" content="https://text2fancy.com/discord-font-generator">
+<meta property="og:image" content="https://text2fancy.com/assets/info-discord-font-generator.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Discord Font Generator — Type your text, pick a style, copy and paste.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://text2fancy.com/assets/info-discord-font-generator.png">
+<meta name="twitter:image:alt" content="Discord Font Generator — Type your text, pick a style, copy and paste.">
+<meta name="theme-color" content="#7952ed">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="preload" href="assets/Poppins_700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/DMSans_400Regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="main.css">
+<script src="site.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Discord Font Generator", "url": "https://text2fancy.com/discord-font-generator", "applicationCategory": "UtilitiesApplication", "description": "Preview Discord fonts for display names, or copy bold, italic, underline and strikethrough Markdown for chat messages. See your text before you paste.", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<script defer src="styles.js"></script>
+<script defer src="copy-events.js"></script>
+<script defer src="app.js"></script>
+</head><body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.8 4.9a5.6 5.6 0 0 0-8 0L12 6l-.9-1.1a5.6 5.6 0 0 0-8 0c-2.2 2.3-2 6.1.3 8.4L12 21l8.6-7.7c2.3-2.3 2.5-6.1.2-8.4Z"/></symbol><symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.8 13.4A9 9 0 0 1 10.6 3.2 9 9 0 1 0 20.8 13.4Z"/></symbol><symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></symbol><symbol id="icon-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15.5 5V4.7A1.8 1.8 0 0 0 13.7 3H5.8A1.8 1.8 0 0 0 4 4.8v9.4c0 1 .8 1.8 1.8 1.8"/></symbol><symbol id="icon-paste" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="5" rx="2"/><path d="M8 4.5H6a2 2 0 0 0-2 2V20a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a2 2 0 0 0-2-2h-2M9 12h6m-6 4h4"/></symbol><symbol id="icon-trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 14c.1.6.6 1 1.2 1h9.6c.6 0 1.1-.4 1.2-1l1-14M10 10v7m4-7v7"/></symbol><symbol id="icon-dice" viewBox="0 0 24 24"><g transform="rotate(-12 12 12)"><rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3" d="M8 8h.1m3.9 4h.1m3.9 4h.1M8 16h.1M16 8h.1"/></g></symbol><symbol id="icon-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol><symbol id="icon-weird" viewBox="0 0 24 24"><path d="M4 21V10a8 8 0 1 1 16 0v11l-4-3-4 3-4-3-4 3Z"/><path d="M9 10v1m6-1v1" stroke-width="2.8"/></symbol><symbol id="icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol><symbol id="icon-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol><symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="icon-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol><symbol id="icon-pen" viewBox="0 0 24 24"><path d="m13 18 7-7-7-7-7 7-3 10ZM15 3l2-2 6 6-2 2M3 21l6-6"/><circle cx="10.5" cy="13.5" r="2"/></symbol><symbol id="icon-eye" viewBox="0 0 24 24"><path d="M2 12S5 5 12 5s10 7 10 7-3 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="icon-spark" viewBox="0 0 24 24"><path d="m10 3 2.1 6.9L19 12l-6.9 2.1L10 21l-2.1-6.9L1 12l6.9-2.1ZM19 2v5m-2.5-2.5h5"/></symbol></svg>
+<a class="skip" href="#editor">Skip to converter</a>
+<header><div class="top">
+<a class="logo" href="/" aria-label="Text2Fancy home"><img alt="" width="40" height="39" src="assets/logo.svg"><span>Text2<b>Fancy</b></span></a>
+<nav aria-label="Main navigation">
+<a class="navitem navhome " href="/">Generator</a>
+<div class="drop"><button class="navitem current" id="toolbtn" aria-label="More tools" aria-expanded="false" aria-controls="toolmenu"><span>More tools</span><svg class="i" aria-hidden="true"><use href="#icon-down"/></svg><b class="mobile"><svg class="i" aria-hidden="true"><use href="#icon-menu"/></svg></b></button>
+<div class="menu" hidden id="toolmenu"><a class="mobile" href="/">Fancy Text Generator</a><a href="/font-changer"><span class="glyph discord" aria-hidden="true">Ff</span>Font Changer</a><a href="/discord-font-generator"><span class="glyph discord" aria-hidden="true">Aa</span>Discord Font Generator</a><a href="/subscript-generator"><span class="glyph sub" aria-hidden="true">x₂</span>Subscript Generator</a><a href="/superscript-generator"><span class="glyph sup" aria-hidden="true">x²</span>Superscript Generator</a><a href="/weird-text-generator"><span class="glyph weird" aria-hidden="true">≋</span>Weird Text Generator</a><a href="/old-english-text-generator"><span class="glyph old" aria-hidden="true">𝔄</span>Old English Text Generator</a></div></div>
+<button class="navitem" aria-label="Favorites" id="openfavs"><svg class="i" aria-hidden="true"><use href="#icon-heart"/></svg><span>Favorites</span><small id="favcount" hidden></small></button>
+<span class="divider"></span><button id="theme" aria-label="Switch to dark mode" class="bare"><svg class="i" aria-hidden="true"><use href="#icon-moon"/></svg></button>
+</nav></div></header>
+<main>
+<section class="hero">
+<div class="sky" aria-hidden="true"><div class="clouds"></div><div class="sparkles"><i class="shine s1"></i><i class="shine s2"></i><i class="shine s3"></i><i class="shine s4"></i><i class="shine s5"></i><i class="shine s6"></i><i class="shine s7"></i><i class="shine s8"></i><i class="shine s9"></i><i class="shine s10"></i><i class="shine s11"></i><i class="shine s12"></i><i class="shine s13"></i><i class="shine s14"></i><i class="shine s15"></i><i class="shine s16"></i><i class="shine s17"></i><i class="shine s18"></i></div></div>
+<div class="content">
+<div class="title">
+<img class="star mascot" src="assets/star.svg" width="80" height="70" alt=""><img class="love mascot" src="assets/heart.svg" width="74" height="64" alt="">
+<h1>Discord Font <em>Generator</em></h1>
+<p>Style a display name or message and preview it in a chat.</p>
+</div>
+<noscript><p class="offline-tip">Enable JavaScript to convert your text. You can still select and copy the examples below.</p></noscript>
+<div class="inputbox">
+<textarea aria-label="Your text" data-sample="Pixel Hero" rows="2" dir="auto" id="editor" placeholder="Type or paste your text here..." spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<div class="actions">
+<button class="mild" id="paste"><svg class="i" aria-hidden="true"><use href="#icon-paste"/></svg>Paste</button>
+<button class="mild" id="example"><svg class="i" aria-hidden="true"><use href="#icon-dice"/></svg>Try an example</button>
+<span class="spacer"></span><span class="count" id="count">0 / 500</span><span class="divider"></span>
+<button class="bare" id="clear" aria-label="Clear text" title="Clear text" disabled><svg class="i" aria-hidden="true"><use href="#icon-trash"/></svg></button>
+</div></div>
+</div></section>
+<div class="content lower">
+<div class="special discord-display">
+<div class="chat-options"><div class="switch" role="group" aria-label="Discord preview" id="chatmode">
+<button data-chat="name" aria-pressed="true">Display name</button>
+<button data-chat="msg" aria-pressed="false">Message</button></div>
+<button id="copy-chat" class="copy"><svg class="i" aria-hidden="true"><use href="#icon-copy"/></svg><span>Copy</span></button></div>
+<div class="chat"><img src="assets/star.svg" width="41" height="36" alt=""><div>
+<strong id="alias" dir="auto"></strong><span class="stamp">Today at 10:30 AM</span>
+<p id="message" dir="auto"></p></div></div>
+<div id="message-controls" hidden>
+<div id="formats" role="group" aria-label="Message formatting"><button data-fmt="unicode" aria-pressed="true">Unicode</button><button data-fmt="bold" aria-pressed="false">Bold</button><button data-fmt="italic" aria-pressed="false">Italic</button><button data-fmt="underline" aria-pressed="false">Underline</button><button data-fmt="strike" aria-pressed="false">Strike</button></div>
+<div id="md-panel" hidden><code dir="auto" id="markup"></code>
+<button id="copy-md" class="copy"><svg class="i" aria-hidden="true"><use href="#icon-copy"/></svg><span>Copy Markdown</span></button></div>
+<p id="md-tip">Choose a format to copy Markdown, or preview a Unicode style below.</p>
+</div></div>
+<section aria-label="Converted text">
+<div class="toolbar" >
+<div class="filters" id="filters" role="group" aria-label="Filter text styles"></div>
+<div class="size-links"><label class="fontscale"><span>A</span><input type="range" aria-label="Preview font size" min="18" max="42" value="29" id="size"><span>A</span></label><div class="quicknav" aria-label="Page shortcuts"><a href="#examples">Examples</a><a href="#tools-list">More tools</a><a href="#help">FAQ</a></div></div></div>
+<div id="grid" class="cards "></div>
+<p id="charhelp" hidden></p>
+<div id="load-edge" aria-hidden="true" hidden></div>
+</section>
+
+<section id="examples" class="secondary examples"><h2>Try a display name</h2><p>Type Nova and compare the three display names below. Check that friends can still recognize your name.</p><dl><div><dt>Small Caps</dt><dd>ɴᴏᴠᴀ</dd></div><div><dt>Gamer Tag</dt><dd>【 𝗡𝗼𝘃𝗮 】</dd></div><div><dt>Sweetheart</dt><dd>♡ 𝒩ℴ𝓋𝒶 ♡</dd></div></dl></section>
+<section id="tools-list" class="secondary explore"><h2>More text tools</h2><div><a href="/"><span class="glyph home" aria-hidden="true">✦</span>Fancy Text Generator</a><a href="/font-changer"><span class="glyph discord" aria-hidden="true">Ff</span>Font Changer</a><a href="/subscript-generator"><span class="glyph sub" aria-hidden="true">x₂</span>Subscript Generator</a><a href="/superscript-generator"><span class="glyph sup" aria-hidden="true">x²</span>Superscript Generator</a><a href="/weird-text-generator"><span class="glyph weird" aria-hidden="true">≋</span>Weird Text Generator</a><a href="/old-english-text-generator"><span class="glyph old" aria-hidden="true">𝔄</span>Old English Text Generator</a></div></section>
+<picture class="secondary howto">
+<source media="(max-width: 720px)" srcset="assets/info-discord-font-generator-mobile.svg" width="360" height="298">
+<img src="assets/info-discord-font-generator.png" width="1200" height="630" loading="lazy" decoding="async" alt="Discord Font Generator. Type a name. Try Nova in Display name mode. Preview a style. Tap Preview to see it in chat. Copy and paste. Use the result as a display name.">
+</picture>
+<section class="secondary guide">
+<h2>How to use Discord fonts</h2><p>Type your name or message in the box above. Every style updates as you type, so you can compare them side by side. When one looks right, press its copy button, open Discord and paste. There is nothing to install, no bot to invite and no account to create. The characters you copy are ordinary Unicode symbols that look like different fonts, which is why they keep their look after pasting.</p>
+<h2>Where can you paste them?</h2><p>The most common place is your display name, which friends see in chats and member lists. You can also set a different nickname in each server if the owner allows it, so one community can see a gothic name while another sees a simple one. Messages, the About Me section and custom status are other good spots. Use plain lowercase letters, digits, underscores and periods for your Discord username. Save the decorative letters for your <a href="https://support.discord.com/hc/en-us/articles/12620128861463-New-Usernames-Display-Names">display name</a>.</p>
+<p>Keep length in mind. Decorations and stacked marks can use up a field’s character limit quickly. If Discord says your text is too long, remove the extra symbols first and paste the shorter name again.</p>
+<h2>Discord formatting versus Unicode fonts</h2><p>For a chat message, switch to Message, choose a format and use Copy Markdown. The code beside the button is the exact text you paste into Discord. Try <code>**bold**</code>, <code>*italic*</code>, <code>__underline__</code> or <code>~~strikethrough~~</code> in a new message. A hash and a space at the start of a line create a large header, while two vertical bars on both sides hide text as a spoiler. Backticks show text in a code box. See the <a href="https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline">Discord formatting guide</a> for more examples.</p>
+<p>These shortcuts are the better choice when you only need emphasis inside a message, because the text stays searchable and readable. They do not work in names. Script, gothic, bubble and small caps styles from this generator travel with the characters themselves. You can even combine both, for example by wrapping a script phrase in spoiler bars.</p>
+<h2>How to style just part of your name</h2>
+<p>Suppose you want the name Nova Studio, with only the first word in script. Enter Nova in the generator and copy the Bold Script result. Paste it into your display name field, add a space and type Studio on your keyboard. You should see 𝓝𝓸𝓿𝓪 Studio. This keeps the second word easy to type.</p>
+<p>For a longer message, write your draft in plain text first. Copy a short title here, choose the style you want, then select just the title in your draft and paste over it. Check that links and mentions still look right before you send the message.</p>
+<h2>Picking a readable style</h2><p>A decorated name should still be easy to recognize. Small caps and bold styles stay clear at small sizes, so they suit nicknames and role-heavy servers. Script and gothic letters look great in a short word but become tiring in a long sentence. Glitch effects stack marks above and below each letter and can overlap the lines around them, so use them sparingly and check the result on your phone as well as your computer.</p>
+<p>Think about other members too. People who use screen readers may hear styled letters read out one symbol at a time, or not at all. Friends also cannot easily search or mention a name they are unable to type. A good habit is to decorate only one part of your name and leave the rest in normal letters. Keep rules, announcements, links and anything important in plain text.</p>
+<h2>Why do I see boxes or question marks?</h2><p>A box often means the device showing the text has no font containing that character. It can look perfect to you and broken to a friend on an older phone. Try a more common style such as bold, italic or small caps, send a test message in a private server, and ask someone on another device how it appears. Some servers also use moderation tools or rules that reset unusual names, so follow the server guidelines and choose a simpler version when asked.</p>
+<h2>Name ideas to try</h2><p>Gamers often pair a gothic or double-struck name with one small symbol. Study groups usually prefer small caps because it looks neat without being loud. For an art or music server, a script word followed by your normal name works nicely. Type a few options, save your favorite styles and compare them before changing your profile. Check the winner in both dark and light themes, because thin letters can be harder to read on one of them.</p>
+</section>
+<section id="help" class="secondary faq" aria-label="Frequently asked questions"><h2>Using styled text in Discord</h2><details><summary>Where can I use these styles?<svg class="i" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p>Try pasting a style into a display name, server nickname or chat message. Discord usernames and display names are different fields. For a username, stick with the simple characters accepted by the app.</p></details><details><summary>How does the chat preview work?<svg class="i" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p>Switch between Display name and Message to see a sample chat with your text. Pick Preview on a style to change the lettering in the chat, then use Copy to take only the converted text.</p></details><details><summary>How do I copy bold text for a Discord message?<svg class="i" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p>Choose Message, then Bold. When you type Nova, the preview shows the bold word. Copy Markdown puts **Nova** on your clipboard. For a display name, choose a Unicode style instead.</p></details><details><summary>Why does my name look different on another device?<svg class="i" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p>Discord uses the fonts available on each device. Decorative letters or symbols may look different or appear as empty squares. Try a simpler style like Bold Sans, or include a plain version of your name.</p></details><details><summary>What happens to the text I enter?<svg class="i" aria-hidden="true"><use href="#icon-plus"/></svg></summary><p>Your text is converted in this browser. The converter does not send it to a server or save it as a favorite. This browser can remember your display settings, favorite styles and local copy counts. Copying sends the result to your device’s clipboard.</p></details></section>
+</div>
+</main>
+<footer><div class="top"><a class="logo" href="/" aria-label="Text2Fancy home"><img alt="" width="40" height="39" src="assets/logo.svg"><span>Text2<b>Fancy</b></span></a><span>© 2026 Text2Fancy</span><nav aria-label="Site information"><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></nav></div></footer>
+<dialog id="favorites" aria-labelledby="favtitle"><div class="dialogtop"><h2 id="favtitle">Favorites</h2><button class="bare dismiss" aria-label="Close favorites"><svg class="i" aria-hidden="true"><use href="#icon-close"/></svg></button></div><div id="saved"></div></dialog>
+<dialog id="manual" aria-labelledby="manualTitle"><div class="dialogtop"><h2 id="manualTitle">Copy your text</h2><button class="bare dismiss" aria-label="Close copy window"><svg class="i" aria-hidden="true"><use href="#icon-close"/></svg></button></div><p>Use your device’s Copy command to copy the selected result.</p><textarea aria-label="Converted text for manual copying" readonly></textarea></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+</body></html>

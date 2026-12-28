@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="298" viewBox="0 0 360 298" role="img">
+<title>Weird Text Generator. Type your text. Try a short phrase like Stay Weird. Adjust Glitch level. Compare the marks on each letter. Copy and paste. Test it in a message draft first.</title>
+<rect width="360" height="298" rx="18" fill="#211a4c"/>
+<path d="M20 65H340 M68 160H340 M68 232H340" stroke="#48416f"/>
+<path d="M37 103V247" stroke="#8073c4" stroke-dasharray="3 4"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#fff">
+<text x="20" y="27" fill="#c3b9ff" font-size="13" letter-spacing="1.4" font-weight="700">TEXT2FANCY</text>
+<text x="20" y="51" font-size="21" font-weight="700">Weird Text Generator</text>
+<path fill="#ffd77a" d="M325 13l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
+<g transform="translate(0 81)">
+  <circle cx="37" cy="22" r="17" fill="#ffdc88"/>
+  <text x="37" y="28" text-anchor="middle" font-size="17" fill="#201846" font-weight="700">1</text>
+  <text x="68" y="17" font-size="18" font-weight="700">Type your text</text>
+  <text x="68" y="39" font-size="15" fill="#e0dcff">Try a short phrase like Stay Weird.</text>
+  </g><g transform="translate(0 153)">
+  <circle cx="37" cy="22" r="17" fill="#ffdc88"/>
+  <text x="37" y="28" text-anchor="middle" font-size="17" fill="#201846" font-weight="700">2</text>
+  <text x="68" y="17" font-size="18" font-weight="700">Adjust Glitch level</text>
+  <text x="68" y="39" font-size="15" fill="#e0dcff">Compare the marks on each letter.</text>
+  </g><g transform="translate(0 225)">
+  <circle cx="37" cy="22" r="17" fill="#ffdc88"/>
+  <text x="37" y="28" text-anchor="middle" font-size="17" fill="#201846" font-weight="700">3</text>
+  <text x="68" y="17" font-size="18" font-weight="700">Copy and paste</text>
+  <text x="68" y="39" font-size="15" fill="#e0dcff">Test it in a message draft first.</text>
+  </g>
+</g></svg>

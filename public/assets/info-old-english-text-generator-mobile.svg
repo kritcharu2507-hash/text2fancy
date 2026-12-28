@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="298" viewBox="0 0 360 298" role="img">
+<title>Old English Text Generator. Enter a name. Start with Royal or Ink. Compare blackletter styles. Look at the shape of the capital. Copy and paste. Try the result in a profile or bio.</title>
+<rect width="360" height="298" rx="18" fill="#211a4c"/>
+<path d="M20 65H340 M68 160H340 M68 232H340" stroke="#48416f"/>
+<path d="M37 103V247" stroke="#8073c4" stroke-dasharray="3 4"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#fff">
+<text x="20" y="27" fill="#c3b9ff" font-size="13" letter-spacing="1.4" font-weight="700">TEXT2FANCY</text>
+<text x="20" y="51" font-size="21" font-weight="700">Old English Text Generator</text>
+<path fill="#ffd77a" d="M325 13l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
+<g transform="translate(0 81)">
+  <circle cx="37" cy="22" r="17" fill="#ffdc88"/>
+  <text x="37" y="28" text-anchor="middle" font-size="17" fill="#201846" font-weight="700">1</text>
+  <text x="68" y="17" font-size="18" font-weight="700">Enter a name</text>
+  <text x="68" y="39" font-size="15" fill="#e0dcff">Start with Royal or Ink.</text>
+  </g><g transform="translate(0 153)">
+  <circle cx="37" cy="22" r="17" fill="#ffdc88"/>
+  <text x="37" y="28" text-anchor="middle" font-size="17" fill="#201846" font-weight="700">2</text>
+  <text x="68" y="17" font-size="18" font-weight="700">Compare blackletter styles</text>
+  <text x="68" y="39" font-size="15" fill="#e0dcff">Look at the shape of the capital.</text>
+  </g><g transform="translate(0 225)">
+  <circle cx="37" cy="22" r="17" fill="#ffdc88"/>
+  <text x="37" y="28" text-anchor="middle" font-size="17" fill="#201846" font-weight="700">3</text>
+  <text x="68" y="17" font-size="18" font-weight="700">Copy and paste</text>
+  <text x="68" y="39" font-size="15" fill="#e0dcff">Try the result in a profile or bio.</text>
+  </g>
+</g></svg>
